@@ -1,0 +1,121 @@
+<!doctype html>
+<!-- Mifsopo GitHub profile README images (2026-12-02), in the style of the MifBlender, MifBridge-Community and
+     Field Manual README art: a dark violet ground, a glass panel, Inter and JetBrains Mono, logo chips, a glowing ring
+     under the hero object. One page, one frame per image: ?frame=banner | divider&n=01&t=Tools | stats.
+     Rendered by render.py with headless Chrome at 2x. No release counts: they change every release. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=block" rel="stylesheet">
+<style>
+  :root { --bg: #0B0814; --mif-200: #DDD6FE; --mif-300: #C4B5FD; --mif-400: #A78BFA; --mif-500: #8B5CF6; --mif-600: #7C3AED;
+          --hi: #F3EFFA; --mid: #BDB3CC; --line: rgba(196,181,253,.18); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { overflow: hidden; background: transparent; }
+  body { font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; color: var(--hi); }
+  .frame { display: none; position: relative; overflow: hidden; }
+  body[data-frame="banner"] .f-banner, body[data-frame="divider"] .f-divider, body[data-frame="stats"] .f-stats { display: block; }
+
+  /* ---------- shared ground ---------- */
+  .ground { position: absolute; inset: 0; background: linear-gradient(180deg, #160E27 0%, #0B0814 75%); }
+  .grid { position: absolute; inset: 0; opacity: .5;
+          background-image: linear-gradient(rgba(167,139,250,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(167,139,250,.06) 1px, transparent 1px);
+          background-size: 40px 40px; mask-image: linear-gradient(90deg, transparent 0%, #000 55%, #000 100%); }
+  .pool { position: absolute; border-radius: 50%; }
+
+  /* ---------- banner 1280 x 420 ---------- */
+  .f-banner { width: 1280px; height: 420px; }
+  .f-banner .pool.a { left: -220px; bottom: -330px; width: 760px; height: 560px; background: radial-gradient(closest-side, rgba(124,58,237,.42), rgba(124,58,237,0)); }
+  .f-banner .pool.b { right: 60px; top: 10px; width: 520px; height: 420px; background: radial-gradient(closest-side, rgba(139,92,246,.42), rgba(139,92,246,0)); }
+  .panel { position: absolute; left: 44px; top: 40px; width: 880px; height: 340px; border-radius: 26px;
+           background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.02));
+           border: 1px solid rgba(196,181,253,.20); box-shadow: 0 20px 60px rgba(4,2,10,.45); padding: 34px 40px; }
+  .pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px 7px 14px; border-radius: 999px;
+          border: 1px solid rgba(196,181,253,.30); background: rgba(255,255,255,.03); font-weight: 600; font-size: 15px; color: var(--mif-200); }
+  .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--mif-400); box-shadow: 0 0 10px var(--mif-400); }
+  .title { margin-top: 16px; font-weight: 800; font-size: 88px; letter-spacing: -3.5px; line-height: .95; }
+  .title b { font-weight: 800; color: var(--mif-400); }
+  .sub { margin-top: 14px; font-weight: 500; font-size: 22px; line-height: 1.38; color: var(--mid); max-width: 720px; }
+  .sub em { font-style: normal; color: var(--hi); }
+  .chips { margin-top: 22px; display: flex; gap: 8px; }
+  .chip { display: flex; align-items: center; gap: 9px; padding: 8px 12px 8px 8px; border-radius: 12px; white-space: nowrap;
+          background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.025)); border: 1px solid var(--line); }
+  .chip.soon { border-style: dashed; background: rgba(255,255,255,.015); }
+  .chip i { flex: none; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: #120C1E; border: 1px solid rgba(255,255,255,.08); }
+  .chip i.light { background: #F1EEF8; }
+  .chip i img { width: 18px; height: 18px; object-fit: contain; }
+  .chip div { display: flex; flex-direction: column; line-height: 1.2; }
+  .chip b { font: 700 12px 'JetBrains Mono', monospace; letter-spacing: .6px; color: var(--hi); }
+  .chip small { font: 600 11.5px 'JetBrains Mono', monospace; letter-spacing: .3px; color: var(--mif-300); }
+  .chip.soon b, .chip.soon small { color: var(--mid); }
+  .hero { position: absolute; left: 930px; top: 0; width: 340px; height: 420px; }
+  .hero .logo { position: absolute; left: 50%; top: 70px; width: 230px; transform: translateX(-50%);
+                filter: drop-shadow(0 0 28px rgba(167,139,250,.55)) drop-shadow(0 18px 30px rgba(4,2,10,.6)); }
+  .hero .ring { position: absolute; left: 50%; top: 318px; width: 300px; height: 66px; transform: translateX(-50%); border-radius: 50%;
+                border: 2.5px solid rgba(221,214,254,.85); box-shadow: 0 0 22px rgba(167,139,250,.8), inset 0 0 22px rgba(167,139,250,.55);
+                background: radial-gradient(closest-side, rgba(139,92,246,.35), rgba(139,92,246,0)); }
+  .edge { position: absolute; inset: 0; box-shadow: inset 0 0 0 1px rgba(196,181,253,.10); }
+
+  /* ---------- divider 1280 x 96, transparent ---------- */
+  .f-divider { width: 1280px; height: 96px; }
+  .f-divider .row { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 22px; }
+  .f-divider hr { flex: 1; height: 2px; border: 0; background: linear-gradient(90deg, rgba(167,139,250,0), rgba(167,139,250,.85)); }
+  .f-divider hr.r { transform: scaleX(-1); }
+  .f-divider .tag { padding: 14px 30px; border-radius: 999px; background: #140E26; border: 1.5px solid rgba(167,139,250,.6);
+                    box-shadow: 0 0 24px rgba(167,139,250,.35); font-weight: 800; font-size: 30px; letter-spacing: -.5px; white-space: nowrap; }
+  .f-divider .tag b { color: var(--mif-400); margin-right: 12px; }
+
+  /* ---------- stats 1280 x 210 ---------- */
+  .f-stats { width: 1280px; height: 210px; border-radius: 22px; }
+  .f-stats .ground { border-radius: 22px; }
+  .f-stats .pool.a { right: -100px; bottom: -260px; width: 700px; height: 480px; background: radial-gradient(closest-side, rgba(124,58,237,.38), rgba(124,58,237,0)); }
+  .cards { position: absolute; inset: 26px 26px 26px 26px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .card { border-radius: 16px; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); padding: 24px 26px; }
+  .card .n { font-weight: 800; font-size: 56px; letter-spacing: -1.5px; line-height: 1; }
+  .card .n b { color: var(--mif-400); font-weight: 800; }
+  .card p { margin-top: 12px; font-size: 22px; line-height: 1.35; color: var(--mid); }
+  .f-stats .edge { border-radius: 22px; }
+</style>
+</head>
+<body>
+  <!-- BANNER -->
+  <div class="frame f-banner">
+    <div class="ground"></div><div class="grid"></div><div class="pool a"></div><div class="pool b"></div>
+    <div class="panel">
+      <div class="pill">Solo developer &middot; building with Claude Code</div>
+      <div class="title">Mif<b>sopo</b></div>
+      <div class="sub">AI tools for game engines and 3D, where <em>every change is read back</em> from the program before it counts as done.</div>
+      <div class="chips">
+        <div class="chip"><i><img src="logos/unreal.svg" style="filter:brightness(0) invert(1)" alt=""></i><div><b>UNREAL</b><small>4.27 &middot; 5.3&ndash;5.8</small></div></div>
+        <div class="chip"><i><img src="logos/unreal.svg" style="filter:brightness(0) invert(1)" alt=""></i><div><b>UEFN</b><small>PREVIEW</small></div></div>
+        <div class="chip"><i><img src="logos/blender.svg" alt=""></i><div><b>BLENDER</b><small>3.6&ndash;5.3</small></div></div>
+        <div class="chip"><i><img src="logos/unity.png" alt=""></i><div><b>UNITY</b><small>2022.3 &middot; 6</small></div></div>
+        <div class="chip soon"><i class="light"><img src="logos/roblox.svg" alt=""></i><div><b>ROBLOX STUDIO</b><small>COMING IN 1.5</small></div></div>
+      </div>
+    </div>
+    <div class="hero"><div class="ring"></div><img class="logo" src="logos/mifsopo-logo.png" alt=""></div>
+    <div class="edge"></div>
+  </div>
+
+  <!-- DIVIDER -->
+  <div class="frame f-divider"><div class="row"><hr><div class="tag"><b id="dn">01</b><span id="dt">Tools</span></div><hr class="r"></div></div>
+
+  <!-- STATS -->
+  <div class="frame f-stats">
+    <div class="ground"></div><div class="pool a"></div>
+    <div class="cards">
+      <div class="card"><div class="n"><b>#</b>9</div><p>worldwide on CCgather, all&nbsp;time</p></div>
+      <div class="card"><div class="n"><b>#</b>6</div><p>worldwide, past month</p></div>
+      <div class="card"><div class="n">258.9<b>B</b></div><p>Claude Code tokens</p></div>
+      <div class="card"><div class="n">775</div><p>sessions, December 2026</p></div>
+    </div>
+    <div class="edge"></div>
+  </div>
+<script>
+  const q = new URLSearchParams(location.search);
+  document.body.dataset.frame = q.get('frame') || 'banner';
+  if (q.get('n')) document.getElementById('dn').textContent = q.get('n');
+  if (q.get('t')) document.getElementById('dt').textContent = q.get('t');
+</script>
+</body>
+</html>
