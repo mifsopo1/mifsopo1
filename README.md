@@ -13,7 +13,7 @@ where every change is read back from the program before it counts as done.
 
 MifBridge and MifBlender are made with Claude Code, every day. On the opt-in
 [CCgather leaderboard](https://ccgather.com/leaderboard?u=mifsopo1) for Claude Code usage, that put me
-**#6 worldwide and #4 in the US** as of December 2026, with 258.9 billion tokens across 775 sessions.
+**#9 worldwide all time, and #6 for the past month**, as of December 2026, with 258.9 billion tokens across 775 sessions.
 
 [Site](https://mifshowcase.store) · [YouTube](https://www.youtube.com/@MifBridge) · [X](https://x.com/mifbridge) ·
 [Bluesky](https://bsky.app/profile/mifbridge.mifshowcase.store) · [LinkedIn](https://www.linkedin.com/in/mifsopo-a2701543b/)
